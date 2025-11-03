@@ -25,7 +25,7 @@ All devices must be connected to the same network (`192.168.8.x` VOXL subnet rec
 VOXL creates Wi-Fi AP:
 
 ```
-SSID: voxl-xxxx
+SSID: voxl
 Password: voxl
 IP: 192.168.8.1
 ```
