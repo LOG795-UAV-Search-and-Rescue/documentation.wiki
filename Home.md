@@ -48,7 +48,7 @@ System capabilities include:
 
 ## How to Run
 
-### 🚁 On the Drone (VOXL)
+### On the Drone (VOXL)
 Send VIO data + listen for trigger:
 
 ```bash
@@ -78,7 +78,7 @@ This script:
 
 | Resource | Link |
 |---|---|
-Drone localization README | *(Insert link once pushed)*  
+Drone localization README | [Drone Localization & VIO Streaming Guide](https://github.com/LOG795-UAV-Search-and-Rescue/drone-code/blob/Location/README.md)
 UGV JSON command spec | In repository wiki  
 ModalAI VOXL Docs | https://docs.modalai.com  
 
