@@ -6,18 +6,18 @@ This wiki covers the complete pipeline for enabling a drone to localize itself a
 
 # What this system includes
 
-## How the drone streams localization data (VIO)
+How the drone streams localization data (VIO)
 
-## How the rover interprets and follows
+How the rover interprets and follows
 
-## Two operating modes:
+Two operating modes:
 
-## Continuous Follow
+Continuous Follow
 
-## Come-To-Me (on-demand)
+Come-To-Me (on-demand)
 
-## Reset & tracking quality fail-safe logic
+Reset & tracking quality fail-safe logic
 
-## Setup, networking, debugging
+Setup, networking, debugging
 
-## Future roadmap & improvements
+Future roadmap & improvements
