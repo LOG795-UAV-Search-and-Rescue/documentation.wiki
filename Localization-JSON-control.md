@@ -120,7 +120,4 @@ This module ensures:
 
 ---
 
-## Next Page
-
-**Page 6 – Manual Tele‑Operation & Emergency Controls**
 
