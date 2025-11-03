@@ -129,4 +129,3 @@ This module delivers:
 - Reset recovery system
 - Field‑tested reliability
 
-Next page: **Rover Firmware + JSON Motor Interface**
