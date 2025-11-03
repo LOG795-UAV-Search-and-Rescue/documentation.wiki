@@ -105,4 +105,3 @@ This wiki ensures that any new developer or engineer can:
 - Understand reset & quality logic  
 - Run and visualize system operation  
 
-Continue to ⇒ **Setup & Networking Guide**
