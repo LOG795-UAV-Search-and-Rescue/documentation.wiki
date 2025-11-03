@@ -115,7 +115,7 @@ To SSH:
 ssh voxl@192.168.8.1
 ```
 
-Password: `oelinux123`
+Password: `voxl`
 
 ---
 
