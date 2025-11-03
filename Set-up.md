@@ -21,7 +21,7 @@ All devices must be connected to the same network (`192.168.8.x` VOXL subnet rec
 
 ## Networking Setup
 
-### **Option A — Drone Hotspot (Recommended for Field)**
+### **Drone Hotspot (Recommended for Field)**
 VOXL creates Wi-Fi AP:
 
 ```
@@ -38,20 +38,6 @@ VOXL | `192.168.8.1`
 Laptop | `192.168.8.xx` (DHCP)  
 UGV Jetson | `192.168.8.xx` (DHCP)  
 
----
-
-### **Option B — Router / Base Station**
-Use a shared router if long-range Wi-Fi or ethernet is needed.
-
-Assign static IPs (recommended):
-
-| Device | Suggested IP |
-|---|---|
-VOXL | `192.168.1.20`  
-Laptop | `192.168.1.21`  
-UGV | `192.168.1.22`  
-
-Update target IP in scripts accordingly.
 
 ---
 
