@@ -74,7 +74,7 @@ T_imu_wrt_vio (m) | Roll Pitch Yaw | features | quality | state
 -0.05 0.11 0.02   | 5.1 -2.9 0.4  | 27       | 94%     | OKAY
 ```
 
-*If quality stays above 50% when moving → good tracking*  
+*If quality stays above 30% when moving → good tracking*  
 *If quality drops to ~1% → reset handling will trigger*
 
 ---
