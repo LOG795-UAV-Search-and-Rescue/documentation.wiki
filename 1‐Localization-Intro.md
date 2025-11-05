@@ -22,10 +22,10 @@ ESP32 Sub‑Controller | Motor command interface for UGV
 The drone streams visual‑inertial odometry (VIO) data in this format:
 
 ```
-timestamp, x, y, quality, reset_flag
+timestamp, x, y, msg ,quality, reset_flag
 ```
 
-The rover receives this, decides movement, and simulates or performs real movement.
+The rover receives this, decides movement, and simulates or performs real movement. The msg contains the mode we're in.
 
 System capabilities include:
 
