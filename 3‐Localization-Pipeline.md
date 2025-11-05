@@ -36,13 +36,13 @@ Laptop / Rover Computer
 Every localization packet sent from the drone has:
 
 ```
-timestamp, x, y, quality, reset_flag
+timestamp, x, y, msg, quality, reset_flag
 ```
 
 Example:
 
 ```
-1738532812.221, -0.120, 0.055, 92, 0
+1738532812.221, -0.120, 0.055, FOLLOW, 92, 0
 ```
 
 | Field | Meaning |
